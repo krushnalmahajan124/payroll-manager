@@ -105,13 +105,13 @@ npm install
 ![Dashboard Overview](screenshots/dashboard.png)
 
 ### 2. Add Employee Modal
-![Add Employee](screenshots/add%20employees.png)
+![Add Employee](screenshots/add-employees.png)
 
 ### 3. Employees Directory
-![Employees Directory](screenshots/employees%20directory.png)
+![Employees Directory](screenshots/employees-directory.png)
 
 ### 4. Payroll & Slips History
-![Payroll History](screenshots/payroll%20%26%20slips.png)
+![Payroll History](screenshots/payroll-slips.png)
 
 ### 5. Official Digital Payslip
 ![Digital Payslip](screenshots/payslip.png)
